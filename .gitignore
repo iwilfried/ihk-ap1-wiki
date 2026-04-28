@@ -1,0 +1,30 @@
+# Obsidian — Workspace-State (geräteabhängig, nicht teilen)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Obsidian — Cache und temporäre Dateien
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# Obsidian Sync — interne Logs
+.obsidian/sync.log
+
+# Obsidian Trash
+.trash/
+
+# Betriebssystem-Mülldateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor-Backups
+*~
+*.swp
+*.swo
+*.bak
+
+# Lokale Notizen, die nicht im Repo landen sollen
+# (eigene private Drafts, falls du welche anlegst)
+private/
+**/*.private.md

@@ -1,0 +1,11 @@
+# Konsistente Zeilenenden über alle Plattformen (Windows ↔ Linux ↔ Mac)
+* text=auto eol=lf
+
+# Markdown- und Konfig-Dateien explizit als Text behandeln
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# PDFs als Binärdateien
+*.pdf binary
